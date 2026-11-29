@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I went to the zoo the other day. There was only a dog in it - it was a shihtzu."
+> "If you're here for the yodeling lesson, please form an orderly orderly orderly queue."
 
 <!-- JOKE:END -->
 </p>
