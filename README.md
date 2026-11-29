@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "If you're here for the yodeling lesson, please form an orderly orderly orderly queue."
+> "I visited my friend at his new house. He told me to make myself at home. So I threw him out. I hate having visitors."
 
 <!-- JOKE:END -->
 </p>
