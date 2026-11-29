@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "There are only 10 kinds of people in this world: those who know binary and those who don't."
+> "I went to the zoo the other day. There was only a dog in it - it was a shihtzu."
 
 <!-- JOKE:END -->
 </p>
