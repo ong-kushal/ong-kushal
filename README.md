@@ -21,9 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "A horse walks into a bar.
-"Hey", the Bartender says.
-"Sure", the horse replies."
+> "ASCII silly question, get a silly ANSI."
 
 <!-- JOKE:END -->
 </p>
