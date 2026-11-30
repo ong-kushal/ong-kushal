@@ -21,7 +21,9 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I visited my friend at his new house. He told me to make myself at home. So I threw him out. I hate having visitors."
+> "A horse walks into a bar.
+"Hey", the Bartender says.
+"Sure", the horse replies."
 
 <!-- JOKE:END -->
 </p>
