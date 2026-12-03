@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "How do you make holy water? You boil the hell out of it."
+> "I was reading a great book about an immortal dog the other day. It was impossible to put down."
 
 <!-- JOKE:END -->
 </p>
