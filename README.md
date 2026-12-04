@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I'll never forget my Granddad's last words to me just before he died. "Are you still holding the ladder?""
+> "I don't know where I stand on abortion. I like killing babies, but I don't like giving women a choice."
 
 <!-- JOKE:END -->
 </p>
