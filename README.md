@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I don't know where I stand on abortion. I like killing babies, but I don't like giving women a choice."
+> "Today I learned that changing random stuff until your program works is "hacky" and a "bad coding practice" but if you do it fast enough it's "Machine Learning" and pays 4x your current salary."
 
 <!-- JOKE:END -->
 </p>
