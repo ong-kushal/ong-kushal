@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I was reading a great book about an immortal dog the other day. It was impossible to put down."
+> "I'll never forget my Granddad's last words to me just before he died. "Are you still holding the ladder?""
 
 <!-- JOKE:END -->
 </p>
