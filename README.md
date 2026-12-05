@@ -21,8 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "My wife is really mad at the fact that I have no sense of direction.
-So I packed up my stuff and right."
+> "How do you make holy water? You freeze it and drill holes in it."
 
 <!-- JOKE:END -->
 </p>
