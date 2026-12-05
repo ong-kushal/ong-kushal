@@ -21,7 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "How do you make holy water? You freeze it and drill holes in it."
+> "A SQL statement walks into a bar and sees two tables.
+It approaches, and asks "may I join you?""
 
 <!-- JOKE:END -->
 </p>
