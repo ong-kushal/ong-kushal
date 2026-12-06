@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Stop being homophobic and rude to the LGBTQ+ community. You should be thanking them for saving us plenty of room in heaven."
+> "I hate double standards. Burn a body at a crematorium, you're "being a respectful friend." Do it at home and you're "destroying evidence.""
 
 <!-- JOKE:END -->
 </p>
