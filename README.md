@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I hate double standards. Burn a body at a crematorium, you're "being a respectful friend." Do it at home and you're "destroying evidence.""
+> "I have a joke about Stack Overflow, but you would say it's a duplicate."
 
 <!-- JOKE:END -->
 </p>
