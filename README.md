@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> ""We messed up the keming again guys.""
+> "Relationship Status: just tried to reach for my dog's paw and he pulled it away so I pretended I was reaching for the remote."
 
 <!-- JOKE:END -->
 </p>
