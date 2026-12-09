@@ -21,7 +21,10 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Relationship Status: just tried to reach for my dog's paw and he pulled it away so I pretended I was reaching for the remote."
+> "Judge: "I sentence you to the maximum punishment..."
+Me (thinking): "Please be death, please be death..."
+Judge: "Learn Java!"
+Me: "Damn.""
 
 <!-- JOKE:END -->
 </p>
