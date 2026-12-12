@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Algorithm: A word used by programmers when they don't want to explain how their code works."
+> "My girlfriend's dog died, so I tried to cheer her up by getting her an identical one. It just made her more upset. She screamed at me, "What am I supposed to do with two dead dogs?""
 
 <!-- JOKE:END -->
 </p>
