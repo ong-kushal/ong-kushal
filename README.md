@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Never date a baker. They're too kneady."
+> "Yo mama is so old, she knew Burger King while he was still a prince."
 
 <!-- JOKE:END -->
 </p>
