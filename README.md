@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Yo mama is so old, she knew Burger King while he was still a prince."
+> "Me and my Jewish friend were eating lunch and I farted. He got mad so I said "cmon man a little gas never killed anyone"."
 
 <!-- JOKE:END -->
 </p>
