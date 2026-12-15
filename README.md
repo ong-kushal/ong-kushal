@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Me and my Jewish friend were eating lunch and I farted. He got mad so I said "cmon man a little gas never killed anyone"."
+> "Debugging: Removing the needles from the haystack."
 
 <!-- JOKE:END -->
 </p>
