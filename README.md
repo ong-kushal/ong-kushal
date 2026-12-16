@@ -21,11 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "How do you tell HTML from HTML5?
-- Try it out in Internet Explorer
-- Did it work?
-- No?
-- It's HTML5."
+> "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science."
 
 <!-- JOKE:END -->
 </p>
