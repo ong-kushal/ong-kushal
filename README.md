@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I was going to tell a dead baby joke. But I decided to abort."
+> "How do you make holy water? You freeze it and drill holes in it."
 
 <!-- JOKE:END -->
 </p>
