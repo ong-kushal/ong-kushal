@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I was struggling to figure out how lightning works, but then it struck me."
+> "I was going to tell a dead baby joke. But I decided to abort."
 
 <!-- JOKE:END -->
 </p>
