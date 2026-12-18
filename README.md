@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I'd tell you a joke about NAT but I would have to translate."
+> "I hate double standards. Burn a body at a crematorium, you're "being a respectful friend." Do it at home and you're "destroying evidence.""
 
 <!-- JOKE:END -->
 </p>
