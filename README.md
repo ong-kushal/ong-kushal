@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I have a joke about Stack Overflow, but you would say it's a duplicate."
+> "I'd tell you a joke about NAT but I would have to translate."
 
 <!-- JOKE:END -->
 </p>
