@@ -21,7 +21,11 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Me and my Jewish friend were eating lunch and I farted. He got mad so I said "cmon man a little gas never killed anyone"."
+> "How do you tell HTML from HTML5?
+- Try it out in Internet Explorer
+- Did it work?
+- No?
+- It's HTML5."
 
 <!-- JOKE:END -->
 </p>
