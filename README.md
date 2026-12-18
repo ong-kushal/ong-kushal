@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I hate double standards. Burn a body at a crematorium, you're "being a respectful friend." Do it at home and you're "destroying evidence.""
+> "Me and my Jewish friend were eating lunch and I farted. He got mad so I said "cmon man a little gas never killed anyone"."
 
 <!-- JOKE:END -->
 </p>
