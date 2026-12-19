@@ -21,7 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I visited my friend at his new house. He told me to make myself at home. So I threw him out. I hate having visitors."
+> "My grandfather says I'm too reliant on technology.
+I called him a hypocrite and unplugged his life support."
 
 <!-- JOKE:END -->
 </p>
