@@ -21,11 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "How do you tell HTML from HTML5?
-- Try it out in Internet Explorer
-- Did it work?
-- No?
-- It's HTML5."
+> "Hey girl are you a school? Because I want to shoot some kids up inside of you."
 
 <!-- JOKE:END -->
 </p>
