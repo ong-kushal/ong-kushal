@@ -21,9 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "My little daughter came to me all excited, saying "Daddy! Daddy! Guess how old I'll be in June!"
-"Oh I don't know princess, why don't you tell me?" I said. She gave me a huge smile and held up four fingers.
-It's now three hours later, police have joined in and she still won't say where she got them."
+> "I visited my friend at his new house. He told me to make myself at home. So I threw him out. I hate having visitors."
 
 <!-- JOKE:END -->
 </p>
