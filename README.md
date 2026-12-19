@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Hey girl are you a school? Because I want to shoot some kids up inside of you."
+> "How do you make holy water? You freeze it and drill holes in it."
 
 <!-- JOKE:END -->
 </p>
