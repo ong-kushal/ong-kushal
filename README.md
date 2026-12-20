@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone."
+> "There are only 10 kinds of people in this world: those who know binary and those who don't."
 
 <!-- JOKE:END -->
 </p>
