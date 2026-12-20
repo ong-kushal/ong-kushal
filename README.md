@@ -21,8 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Have a great weekend!
-I hope your code behaves the same on Monday as it did on Friday."
+> "Debugging: Removing the needles from the haystack."
 
 <!-- JOKE:END -->
 </p>
