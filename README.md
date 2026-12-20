@@ -21,8 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "My grandfather says I'm too reliant on technology.
-I called him a hypocrite and unplugged his life support."
+> "Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone."
 
 <!-- JOKE:END -->
 </p>
