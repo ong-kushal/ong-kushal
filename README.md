@@ -21,12 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> ""Knock, knock."
-"Who's there?"
-
-[very long pause]
-
-"Java.""
+> "Have a great weekend!
+I hope your code behaves the same on Monday as it did on Friday."
 
 <!-- JOKE:END -->
 </p>
