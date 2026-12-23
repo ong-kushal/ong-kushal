@@ -21,8 +21,9 @@
 <p center>
 <!-- JOKE:START -->
 
-> "My wife and I have reached the difficult decision that we do not want children.
-If anybody does, please just send me your contact details and we can drop them off tomorrow."
+> "A horse walks into a bar.
+"Hey", the Bartender says.
+"Sure", the horse replies."
 
 <!-- JOKE:END -->
 </p>
