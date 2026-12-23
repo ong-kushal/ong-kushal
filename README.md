@@ -21,9 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "A horse walks into a bar.
-"Hey", the Bartender says.
-"Sure", the horse replies."
+> "Have a great weekend!
+I hope your code behaves the same on Monday as it did on Friday."
 
 <!-- JOKE:END -->
 </p>
