@@ -21,7 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I was going to tell a dead baby joke. But I decided to abort."
+> "My wife and I have reached the difficult decision that we do not want children.
+If anybody does, please just send me your contact details and we can drop them off tomorrow."
 
 <!-- JOKE:END -->
 </p>
