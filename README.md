@@ -21,7 +21,11 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Relationship Status: just tried to reach for my dog's paw and he pulled it away so I pretended I was reaching for the remote."
+> "How do you tell HTML from HTML5?
+- Try it out in Internet Explorer
+- Did it work?
+- No?
+- It's HTML5."
 
 <!-- JOKE:END -->
 </p>
