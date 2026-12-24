@@ -21,11 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "How do you tell HTML from HTML5?
-- Try it out in Internet Explorer
-- Did it work?
-- No?
-- It's HTML5."
+> "I have a fish that can breakdance! Only for 20 seconds though, and only once."
 
 <!-- JOKE:END -->
 </p>
