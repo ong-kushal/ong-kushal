@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I have a fish that can breakdance! Only for 20 seconds though, and only once."
+> "Saying that Java is nice because it works on every OS is like saying that anal sex is nice because it works on every gender."
 
 <!-- JOKE:END -->
 </p>
