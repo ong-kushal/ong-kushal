@@ -21,11 +21,10 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Hey Girl,
-Roses are #ff0000,
-Violets are #0000ff,
-I use hex codes,
-But I'd use RGB for you."
+> "Judge: "I sentence you to the maximum punishment..."
+Me (thinking): "Please be death, please be death..."
+Judge: "Learn Java!"
+Me: "Damn.""
 
 <!-- JOKE:END -->
 </p>
