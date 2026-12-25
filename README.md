@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Saying that Java is nice because it works on every OS is like saying that anal sex is nice because it works on every gender."
+> "Two fish in a tank. One turns to the other and says, "Do you know how to drive this thing?""
 
 <!-- JOKE:END -->
 </p>
