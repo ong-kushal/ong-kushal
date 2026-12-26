@@ -21,9 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Doctor: "I have some news about your baby."
-Parents: "Don't tell us the gender, we want to keep it a surprise."
-Doctor: "Oh I get it, you're those type of people. Okay, well IT is not breathing.""
+> "My husband and I were happy for 20 years. And then we met."
 
 <!-- JOKE:END -->
 </p>
