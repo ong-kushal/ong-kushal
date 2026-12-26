@@ -21,7 +21,11 @@
 <p center>
 <!-- JOKE:START -->
 
-> "My husband and I were happy for 20 years. And then we met."
+> "Hey Girl,
+Roses are #ff0000,
+Violets are #0000ff,
+I use hex codes,
+But I'd use RGB for you."
 
 <!-- JOKE:END -->
 </p>
