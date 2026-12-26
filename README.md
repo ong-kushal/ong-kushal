@@ -21,10 +21,9 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Judge: "I sentence you to the maximum punishment..."
-Me (thinking): "Please be death, please be death..."
-Judge: "Learn Java!"
-Me: "Damn.""
+> "Doctor: "I have some news about your baby."
+Parents: "Don't tell us the gender, we want to keep it a surprise."
+Doctor: "Oh I get it, you're those type of people. Okay, well IT is not breathing.""
 
 <!-- JOKE:END -->
 </p>
