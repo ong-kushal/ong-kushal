@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I bought some shoes from a drug dealer. I don't know what he laced them with, but I was tripping all day!"
+> "I didn't vaccinate my 10 kids and the one that survived is fine!"
 
 <!-- JOKE:END -->
 </p>
