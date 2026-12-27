@@ -21,7 +21,11 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone."
+> "Hey Girl,
+Roses are #ff0000,
+Violets are #0000ff,
+I use hex codes,
+But I'd use RGB for you."
 
 <!-- JOKE:END -->
 </p>
