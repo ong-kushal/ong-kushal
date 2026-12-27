@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I didn't vaccinate my 10 kids and the one that survived is fine!"
+> "I have a joke about trickle down economics, but 99% of you will never get it."
 
 <!-- JOKE:END -->
 </p>
