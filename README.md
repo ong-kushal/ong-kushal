@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I have a joke about trickle down economics, but 99% of you will never get it."
+> "// This line doesn't actually do anything, but the code stops working when I delete it."
 
 <!-- JOKE:END -->
 </p>
