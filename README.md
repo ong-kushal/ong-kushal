@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "// This line doesn't actually do anything, but the code stops working when I delete it."
+> "Yo mama is so old, she knew Burger King while he was still a prince."
 
 <!-- JOKE:END -->
 </p>
