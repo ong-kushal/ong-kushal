@@ -21,8 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Today, my son asked "Can I have a book mark?" and I burst into tears.
-11 years old and he still doesn't know my name is Brian."
+> "Debugging: Removing the needles from the haystack."
 
 <!-- JOKE:END -->
 </p>
