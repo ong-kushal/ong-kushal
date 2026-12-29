@@ -21,7 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Yo mama is so old, she knew Burger King while he was still a prince."
+> "Today, my son asked "Can I have a book mark?" and I burst into tears.
+11 years old and he still doesn't know my name is Brian."
 
 <!-- JOKE:END -->
 </p>
