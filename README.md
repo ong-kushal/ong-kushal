@@ -21,7 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Debugging: Removing the needles from the haystack."
+> "My wife is really mad at the fact that I have no sense of direction.
+So I packed up my stuff and right."
 
 <!-- JOKE:END -->
 </p>
