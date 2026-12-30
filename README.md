@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "In Soviet Russia, gay sex gets you arrested. In America, getting arrested gets you gay sex."
+> "// This line doesn't actually do anything, but the code stops working when I delete it."
 
 <!-- JOKE:END -->
 </p>
