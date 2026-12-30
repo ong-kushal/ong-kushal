@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Today I learned that changing random stuff until your program works is "hacky" and a "bad coding practice" but if you do it fast enough it's "Machine Learning" and pays 4x your current salary."
+> "In Soviet Russia, gay sex gets you arrested. In America, getting arrested gets you gay sex."
 
 <!-- JOKE:END -->
 </p>
