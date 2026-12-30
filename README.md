@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "// This line doesn't actually do anything, but the code stops working when I delete it."
+> "UDP is better in the COVID era since it avoids unnecessary handshakes."
 
 <!-- JOKE:END -->
 </p>
