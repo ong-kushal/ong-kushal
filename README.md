@@ -21,8 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "My grandfather says I'm too reliant on technology.
-I called him a hypocrite and unplugged his life support."
+> "A programmer puts two glasses on his bedside table before going to sleep.
+A full one, in case he gets thirsty, and an empty one, in case he doesn't."
 
 <!-- JOKE:END -->
 </p>
