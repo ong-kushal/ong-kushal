@@ -21,7 +21,8 @@
 <p center>
 <!-- JOKE:START -->
 
-> "UDP is better in the COVID era since it avoids unnecessary handshakes."
+> "My grandfather says I'm too reliant on technology.
+I called him a hypocrite and unplugged his life support."
 
 <!-- JOKE:END -->
 </p>
