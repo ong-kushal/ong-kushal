@@ -21,7 +21,9 @@
 <p center>
 <!-- JOKE:START -->
 
-> "I was reading a great book about an immortal dog the other day. It was impossible to put down."
+> ""Can I tell you a TCP joke?"
+"Please tell me a TCP joke."
+"OK, I'll tell you a TCP joke.""
 
 <!-- JOKE:END -->
 </p>
