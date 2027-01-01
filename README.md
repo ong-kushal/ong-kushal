@@ -21,9 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> ""Can I tell you a TCP joke?"
-"Please tell me a TCP joke."
-"OK, I'll tell you a TCP joke.""
+> "Me and my Jewish friend were eating lunch and I farted. He got mad so I said "cmon man a little gas never killed anyone"."
 
 <!-- JOKE:END -->
 </p>
