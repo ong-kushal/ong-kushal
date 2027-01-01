@@ -21,7 +21,11 @@
 <p center>
 <!-- JOKE:START -->
 
-> "How do you make holy water? You freeze it and drill holes in it."
+> "Knock knock.
+Who's there?
+Recursion.
+Recursion who?
+Knock knock."
 
 <!-- JOKE:END -->
 </p>
