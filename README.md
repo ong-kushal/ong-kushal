@@ -21,11 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "Knock knock.
-Who's there?
-Recursion.
-Recursion who?
-Knock knock."
+> "If you're here for the yodeling lesson, please form an orderly orderly orderly queue."
 
 <!-- JOKE:END -->
 </p>
