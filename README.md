@@ -21,7 +21,7 @@
 <p center>
 <!-- JOKE:START -->
 
-> "If you're here for the yodeling lesson, please form an orderly orderly orderly queue."
+> "My ex had an accident. I told the paramedics the wrong blood type for her. She'll finally experience what rejection is really like."
 
 <!-- JOKE:END -->
 </p>
